@@ -10,7 +10,7 @@ Editor de video gratuito para Windows. / Free video editor for Windows.
 2. Lapso abre en el idioma de tu Windows. Se cambia en **Archivo > Configuración**.
 3. Las versiones nuevas se descargan solas al abrir la app.
 
-Necesitas Windows 10 u 11 de 64 bits. Se recomiendan 8 GB de memoria y una tarjeta de video, aunque sea integrada. La primera vez que transcribas, Lapso pide permiso para descargar un modelo de voz de 574 MB; después funciona sin internet y tu audio no sale de tu equipo.
+Necesitas Windows 10 u 11 de 64 bits. Se recomiendan 8 GB de memoria y una tarjeta de video, aunque sea integrada. La primera vez que transcribas, Lapso pide permiso para descargar los modelos de voz, de 962 MB; después funciona sin internet y tu audio no sale de tu equipo.
 
 Si algo falla: **Archivo > Configuración > Informe de problemas** junta los datos para reportarlo.
 
@@ -20,7 +20,7 @@ Si algo falla: **Archivo > Configuración > Informe de problemas** junta los dat
 2. Lapso opens in the language of your Windows. Change it in **File > Settings**.
 3. New versions download on their own when you open the app.
 
-You need 64-bit Windows 10 or 11. 8 GB of memory and a graphics card, even an integrated one, are recommended. The first time you transcribe, Lapso asks before downloading a 574 MB speech model; after that it works offline and your audio never leaves your computer.
+You need 64-bit Windows 10 or 11. 8 GB of memory and a graphics card, even an integrated one, are recommended. The first time you transcribe, Lapso asks before downloading 962 MB of speech models; after that it works offline and your audio never leaves your computer.
 
 If something goes wrong: **File > Settings > Problem report** gathers the details to report it.
 
