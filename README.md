@@ -2,7 +2,7 @@
 
 Editor de video gratuito para Windows. / Free video editor for Windows.
 
-**[Descargar / Download](https://github.com/KazooGod02/lapso/releases/latest)**
+**[Página / Website](https://kazoogod02.github.io/lapso/)** · **[Descargar / Download](https://github.com/KazooGod02/lapso/releases/latest)**
 
 ## Español
 
